@@ -1,13 +1,25 @@
 {
   "schema_version": 2,
-  "generated_through": "2026-12-04",
-  "component_data_through": "2026-12-04",
+  "generated_through": "2026-12-08",
+  "component_data_through": "2026-12-08",
   "component_membership_filter": {
-    "raw_rows": 516001,
-    "eligible_rows": 515921,
-    "excluded_rows": 80,
+    "raw_rows": 517060,
+    "eligible_rows": 516121,
+    "excluded_rows": 939,
     "excluded_tickers": [
-      "BIG"
+      "ABT",
+      "BC",
+      "BIG",
+      "CLF",
+      "DCH",
+      "GABC",
+      "HBNC",
+      "LEA",
+      "NEOG",
+      "SGA",
+      "SHW",
+      "ULS",
+      "WEN"
     ]
   },
   "price_performance_filters": {
@@ -1513,7 +1525,7 @@
             {
               "feat": "Largest cumulative contribution over all GLI sessions",
               "holder": "LLY \u2014 Eli Lilly and Company",
-              "value": "+37.06 points",
+              "value": "+36.94 points",
               "date": "",
               "detail": "",
               "ticker": "LLY",
@@ -2153,7 +2165,7 @@
             {
               "feat": "Highest component relative volume versus prior 20-session average",
               "holder": "SEAT \u2014 Vivid Seats Inc.",
-              "value": "894.68\u00d7",
+              "value": "899.36\u00d7",
               "date": "2026-11-19",
               "detail": "",
               "ticker": "SEAT",
@@ -2180,7 +2192,7 @@
             {
               "feat": "Most sessions as the GLI\u2019s highest-volume component",
               "holder": "F \u2014 Ford Motor Company",
-              "value": "4,762 sessions",
+              "value": "4,765 sessions",
               "date": "",
               "detail": "",
               "ticker": "F",
@@ -2207,16 +2219,16 @@
             {
               "feat": "Most shares traded during one continuous GLI tenure",
               "holder": "F \u2014 Ford Motor Company",
-              "value": "296,146,343,020",
-              "date": "2026-12-04",
-              "detail": "2005-08-01 through 2026-12-04",
+              "value": "296,282,938,012",
+              "date": "2026-12-08",
+              "detail": "2005-08-01 through 2026-12-08",
               "ticker": "F",
               "raw": null
             },
             {
               "feat": "Most shares traded across all GLI tenures",
               "holder": "F \u2014 Ford Motor Company",
-              "value": "296,146,343,020",
+              "value": "296,282,938,012",
               "date": "",
               "detail": "",
               "ticker": "F",
@@ -2225,9 +2237,9 @@
             {
               "feat": "Highest average daily volume during one continuous GLI tenure",
               "holder": "F \u2014 Ford Motor Company",
-              "value": "55,138,027",
-              "date": "2026-12-04",
-              "detail": "2005-08-01 through 2026-12-04",
+              "value": "55,142,925",
+              "date": "2026-12-08",
+              "detail": "2005-08-01 through 2026-12-08",
               "ticker": "F",
               "raw": null
             },
@@ -2412,16 +2424,16 @@
             {
               "feat": "Longest continuous GLI tenure",
               "holder": "Multiple",
-              "value": "5,371 sessions",
-              "date": "2026-12-04",
-              "detail": "2005-08-01 through 2026-12-04; AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
+              "value": "5,373 sessions",
+              "date": "2026-12-08",
+              "detail": "2005-08-01 through 2026-12-08; AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
               "ticker": "",
               "raw": null
             },
             {
               "feat": "Most total sessions as a GLI component",
               "holder": "Multiple",
-              "value": "5,371 sessions",
+              "value": "5,373 sessions",
               "date": "",
               "detail": "AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
               "ticker": "",
@@ -2439,9 +2451,9 @@
             {
               "feat": "Oldest continuously active GLI component",
               "holder": "Multiple",
-              "value": "5,371 sessions",
+              "value": "5,373 sessions",
               "date": "2005-08-01",
-              "detail": "Active through 2026-12-04; AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
+              "detail": "Active through 2026-12-08; AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
               "ticker": "",
               "raw": null
             },
@@ -2449,7 +2461,7 @@
               "feat": "Original components still active",
               "holder": "Multiple",
               "value": "8 components",
-              "date": "2026-12-04",
+              "date": "2026-12-08",
               "detail": "AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
               "ticker": "",
               "raw": null
@@ -2473,7 +2485,7 @@
               "holder": "Multiple",
               "value": "2 tenures",
               "date": "",
-              "detail": "BBWI, DOW, PATK, SYK, WEC",
+              "detail": "BBWI, BC, DOW, GABC, HBNC, LEA, NEOG, PATK, SYK, WEC, WEN",
               "ticker": "",
               "raw": null
             },
@@ -2488,20 +2500,20 @@
             },
             {
               "feat": "Most recent returning component",
-              "holder": "BBWI \u2014 Bath & Body Works, Inc.",
-              "value": "61 sessions absent",
-              "date": "2026-04-01",
-              "detail": "",
-              "ticker": "BBWI",
+              "holder": "Multiple",
+              "value": "5136 sessions absent",
+              "date": "2026-12-07",
+              "detail": "BC, GABC, HBNC, LEA, NEOG, WEN",
+              "ticker": "",
               "raw": null
             },
             {
               "feat": "Longest absence before returning",
-              "holder": "PATK \u2014 Patrick Industries, Inc.",
-              "value": "2,432 sessions",
-              "date": "2018-12-06",
-              "detail": "Absent after 2009-04-08",
-              "ticker": "PATK",
+              "holder": "HBNC \u2014 Horizon Bancorp, Inc.",
+              "value": "5,334 sessions",
+              "date": "2026-12-07",
+              "detail": "Absent after 2005-09-21",
+              "ticker": "HBNC",
               "raw": null
             },
             {
@@ -2515,11 +2527,11 @@
             },
             {
               "feat": "Most total sessions spent outside the index between active tenures",
-              "holder": "PATK \u2014 Patrick Industries, Inc.",
-              "value": "2,432 sessions",
+              "holder": "HBNC \u2014 Horizon Bancorp, Inc.",
+              "value": "5,334 sessions",
               "date": "",
               "detail": "",
-              "ticker": "PATK",
+              "ticker": "HBNC",
               "raw": null
             },
             {
@@ -2593,8 +2605,8 @@
             {
               "feat": "Longest continuously represented corporate lineage",
               "holder": "Multiple",
-              "value": "7,795 calendar days",
-              "date": "2026-12-04",
+              "value": "7,799 calendar days",
+              "date": "2026-12-08",
               "detail": "Since 2005-08-01; AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
               "ticker": "",
               "raw": null
@@ -2602,8 +2614,8 @@
             {
               "feat": "Longest tenure under one ticker",
               "holder": "Multiple",
-              "value": "7,795 calendar days",
-              "date": "2026-12-04",
+              "value": "7,799 calendar days",
+              "date": "2026-12-08",
               "detail": "Since 2005-08-01; AEP, F, FITB, LKFN, MCD, SKY, SRCE, WHR",
               "ticker": "",
               "raw": null
@@ -2611,8 +2623,8 @@
             {
               "feat": "Longest tenure under one company name",
               "holder": "Multiple",
-              "value": "7,795 calendar days",
-              "date": "2026-12-04",
+              "value": "7,799 calendar days",
+              "date": "2026-12-08",
               "detail": "Since 2005-08-01; 1st Source Corporation, American Electric Power Company, Inc., Fifth Third Bancorp, Ford Motor Company, Lakeland Financial Corporation, McDonald's Corporation, Whirlpool Corporation",
               "ticker": "",
               "raw": null
